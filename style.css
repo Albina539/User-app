@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    rgb(120, 155, 230) 0%,
+    rgb(197, 234, 122) 100%
+  );
+}
+
+.container {
+  padding: 10px 0 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-section {
+  width: 100%;
+  max-width: 1000px;
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.title {
+  color: aliceblue;
+  font-size: 45px;
+  margin: 0;
+}
+
+.form-block {
+  width: 100%;
+  max-width: 320px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.control-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 2px;
+}
+
+.form-label {
+  color: aliceblue;
+  font-size: 16px;
+}
+
+.form-control {
+  height: 30px;
+  padding: 0 5px;
+  font-size: 18px;
+  color: aliceblue;
+  text-transform: uppercase;
+  background-color: rgb(25, 24, 52);
+  border: none;
+  border-radius: 5px;
+}
+
+.form-control:focus-visible {
+  outline: 2px solid aliceblue;
+}
+
+.form-control--email {
+  text-transform: initial;
+}
+
+.btn {
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  color: rgb(25, 24, 52);
+  font-weight: 700;
+  text-transform: capitalize;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:focus-visible {
+  outline: 2px solid aliceblue;
+}
+
+.create-btn {
+  margin: 5px 0 0 0;
+  background-color: rgb(222, 239, 203);
+}
+
+.users-container {
+  margin: 0 auto;
+  padding: 20px 0 50px 0;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.user-card {
+  max-width: 350px;
+  height: 430px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background: linear-gradient(
+    180deg,
+    rgb(255, 255, 255) 0%,
+    rgb(185, 242, 159) 100%
+  );
+  color: rgb(25, 24, 52);
+  position: relative;
+
+  h3 {
+    margin: 0;
+  }
+
+  img {
+    width: 100%;
+    object-fit: cover;
+    margin-top: auto;
+  }
+
+  p {
+    margin: 5px 0;
+  }
+
+  span {
+    font-size: 12px;
+  }
+
+  .user-edit-btn {
+    position: absolute;
+    top: 3px;
+    right: 42px;
+    cursor: pointer;
+  }
+
+  .user-remove-btn {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    cursor: pointer;
+  }
+}
+
+.user-card:hover {
+  box-shadow: 0 0 15px 8px rgb(235, 217, 217);
+}
+
+.edit-form-dialog {
+  margin: 0;
+  position: absolute;
+  min-width: 300px;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  border: none;
+
+  .form-label {
+    color: rgb(12, 15, 17);
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    cursor: pointer;
+  }
+}
+
+.edit-form-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}

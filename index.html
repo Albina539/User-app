@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User App</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <section class="login-section">
+        <h1 class="title">Users App</h1>
+        <div class="form-block">
+          <form class="form" data-create-user-form>
+            <div class="control-field">
+              <label for="nameId" class="form-label">Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="nameId"
+                name="userName"
+                required
+                minlength="2"
+                maxlength="23"
+              />
+            </div>
+
+            <div class="control-field">
+              <label for="cityId" class="form-label">City</label>
+              <input
+                type="text"
+                class="form-control"
+                id="cityId"
+                name="userCity"
+                required
+                minlength="2"
+                maxlength="20"
+              />
+            </div>
+
+            <div class="control-field">
+              <label for="emailId" class="form-label">Email</label>
+              <input
+                type="email"
+                class="form-control form-control--email"
+                id="emailId"
+                name="userEmail"
+                required
+              />
+            </div>
+
+            <div class="control-field">
+              <label for="imagesUrlId" class="form-label">Images</label>
+              <select
+                name="userImageUrl"
+                id="imagesUrlId"
+                class="form-control form-control--images"
+                required
+              >
+                <option value="">Image URL</option>
+                <hr />
+                <option
+                  value="https://i.pinimg.com/originals/6b/5c/54/6b5c5461d8b36614322d4b4e7d4cc971.jpg"
+                >
+                  Cat 1
+                </option>
+                <option
+                  value="https://avatars.mds.yandex.net/i?id=88c1bc5c684c9a8e76a771015283e4e7_l-5240374-images-thumbs&n=13"
+                >
+                  Cat 2
+                </option>
+                <option
+                  value="https://cdnstatic.rg.ru/crop1000x667/uploads/images/2024/11/01/istock-1431487447_066.jpg"
+                >
+                  Dog 1
+                </option>
+                <option
+                  value="https://i.okcdn.ru/i?r=CICTQJv1RQZIqEhgaodSTBIBMCxAxpEaBUnF3H6zft6KSoOSj_2nO8gHZyqoXF1acS5efn4gqt7eu3EEc8w8AyvrPBh9uXVG9K7LUywCZgbIAGjOZiwhzwQq8GPJYfs48q2iQh_Ai33YIbeOd_mdUHzXSA1N0uWw5o_By5Tf8z_Ay0FKtnaiI_H4yMGTKNR6jaoeXtsAAAAp"
+                >
+                  Dog 2
+                </option>
+                <option
+                  value="https://img.freepik.com/free-photo/view-colorful-3d-fish-swimming-underwater_23-2150721068.jpg?semt=ais_hybrid&w=740"
+                >
+                  Fish 1
+                </option>
+                <option
+                  value="https://img.freepik.com/free-photo/cute-fish-near-coral-reef_23-2150699429.jpg"
+                >
+                  Fish 2
+                </option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn create-btn">Create User</button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <hr />
+
+    <div class="users-container" data-users-container></div>
+
+    <dialog class="edit-form-dialog" data-edit-form-dialog></dialog>
+  </body>
+</html>
